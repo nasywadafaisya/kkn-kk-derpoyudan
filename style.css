@@ -1,0 +1,175 @@
+/* ==========================================
+   1. BACKGROUND TEMA LOGIN
+   ========================================== */
+.stApp {
+  background: linear-gradient(135deg, #059669 0%, #10b981 50%, #d1fae5 100%) !important;
+  background-attachment: fixed;
+}
+
+@media (prefers-color-scheme: dark) {
+  .stApp {
+    background: linear-gradient(135deg, #064e3b 0%, #0f172a 60%, #020617 100%) !important;
+    background-attachment: fixed;
+  }
+}
+
+[data-theme="dark"] .stApp {
+  background: linear-gradient(135deg, #064e3b 0%, #0f172a 60%, #020617 100%) !important;
+  background-attachment: fixed;
+}
+
+/* Background Khusus Dashboard */
+.stApp.dashboard-bg {
+  background-image: url("data:image/jpeg;base64,VAR_BASE64_IMAGE") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+}
+
+[data-testid="stHeader"] {
+  background: rgba(0, 0, 0, 0);
+}
+
+.main .block-container {
+  background-color: transparent !important;
+  padding: 1rem 2rem !important;
+  max-width: 100% !important;
+}
+
+/* ==========================================
+   2. KARTU LOGIN GLASSMORPHISM
+   ========================================== */
+div[data-testid="stColumn"]:has(.login-box-target) {
+  background: rgba(15, 23, 42, 0.65) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+  border-radius: 20px !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  padding: 35px 30px !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4) !important;
+  margin: 0 auto !important;
+}
+
+/* ==========================================
+   3. MEMAKSA TEKS INPUT GELAP PADA LIGHT MODE
+   ========================================== */
+
+/* Mengunci latar belakang kotak input menjadi putih di Light Mode */
+[data-theme="light"] div[data-testid="stTextInput"] div[data-baseweb="input"],
+[data-theme="light"] div[data-testid="stTextInput"] div[data-baseweb="base-input"] {
+  background-color: #ffffff !important;
+  border: 1px solid #94a3b8 !important;
+  border-radius: 10px !important;
+}
+
+/* MEMAKSA TEKS INPUT HITAM PEKAT (Menembus semua tag input) */
+[data-theme="light"] div[data-testid="stTextInput"] input,
+[data-theme="light"] div[data-testid="stTextInput"] input[type="text"],
+[data-theme="light"] div[data-testid="stTextInput"] input[type="password"] {
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+  caret-color: #000000 !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+}
+
+/* Memaksa Teks Placeholder Gelap */
+[data-theme="light"] div[data-testid="stTextInput"] input::placeholder {
+  color: #475569 !important;
+  -webkit-text-fill-color: #475569 !important;
+  opacity: 1 !important;
+}
+
+/* Memaksa Autofill Browser Tetap Berteks Hitam */
+[data-theme="light"] input:-webkit-autofill,
+[data-theme="light"] input:-webkit-autofill:hover,
+[data-theme="light"] input:-webkit-autofill:focus,
+[data-theme="light"] input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #ffffff inset !important;
+  -webkit-text-fill-color: #000000 !important;
+}
+
+/* Memaksa Ikon Mata (Show Password) Hitam */
+[data-theme="light"] div[data-testid="stTextInput"] [data-baseweb="icon"] *,
+[data-theme="light"] div[data-testid="stTextInput"] button svg * {
+  fill: #000000 !important;
+  color: #000000 !important;
+  stroke: #000000 !important;
+}
+
+/* ==========================================
+   4. PENGATURAN DARK MODE (TEKS PUTIH)
+   ========================================== */
+[data-theme="dark"] div[data-testid="stTextInput"] div[data-baseweb="input"],
+[data-theme="dark"] div[data-testid="stTextInput"] div[data-baseweb="base-input"] {
+  background-color: rgba(15, 23, 42, 0.75) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  border-radius: 10px !important;
+}
+
+[data-theme="dark"] div[data-testid="stTextInput"] input {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff !important;
+  font-weight: 500 !important;
+}
+
+[data-theme="dark"] div[data-testid="stTextInput"] input::placeholder {
+  color: rgba(255, 255, 255, 0.6) !important;
+  -webkit-text-fill-color: rgba(255, 255, 255, 0.6) !important;
+}
+
+[data-theme="dark"] input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 30px #0f172a inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+[data-theme="dark"] div[data-testid="stTextInput"] [data-baseweb="icon"] *,
+[data-theme="dark"] div[data-testid="stTextInput"] button svg * {
+  fill: #ffffff !important;
+  color: #ffffff !important;
+}
+
+/* ==========================================
+   5. ELEMEN UMUM
+   ========================================== */
+div[data-testid="stTextInput"] label,
+div[data-testid="stTextInput"] label p {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8) !important;
+}
+
+button[kind="primary"] {
+  background: linear-gradient(135deg, #16a34a 0%, #15803d 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: 10px !important;
+  font-weight: 700 !important;
+  padding: 12px 0 !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3) !important;
+  color: #ffffff !important;
+}
+
+button[kind="primary"]:hover {
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%) !important;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: #ffffff !important;
+  font-weight: 800 !important;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.8) !important;
+}
+
+[data-testid="stPlotlyChart"] {
+  background: rgba(15, 23, 42, 0.55) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border-radius: 16px !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  padding: 12px !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
